@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "generated_at": "2026-01-20T18:00:42.956926",
+    "num_queries": 200,
+    "total_candidates": 4000,
+    "seed": 42,
+    "version": "1.0.0"
+  },
+  "aggregate_results": {
+    "phoenix_baseline": {
+      "ndcg": {
+        "@5": 0.652644187237545,
+        "@10": 0.7276261811700594,
+        "@20": 0.875163472564113
+      },
+      "satisfaction": {
+        "@5": 0.6656739813210657,
+        "@10": 0.6861556386965123,
+        "@20": 0.675584565074957
+      },
+      "quality_distribution": {
+        "high_quality": 0.4005,
+        "low_quality": 0.3295,
+        "harmful": 0.07150000000000001
+      },
+      "diversity": {
+        "topic": 0.6585,
+        "sentiment": 0.9816666666666667
+      },
+      "negative_exposure": {
+        "@5": 0.2660240501359869,
+        "@10": 0.2467237108449825
+      },
+      "kendall_tau": 0.06463157894736841
+    },
+    "weighted_scorer": {
+      "ndcg": {
+        "@5": 0.9884190007047011,
+        "@10": 0.9827947905984569,
+        "@20": 0.9945967843451748
+      },
+      "satisfaction": {
+        "@5": 0.981474467766709,
+        "@10": 0.8660716897076004,
+        "@20": 0.675584565074957
+      },
+      "quality_distribution": {
+        "high_quality": 0.6,
+        "low_quality": 0.014500000000000002,
+        "harmful": 0.0
+      },
+      "diversity": {
+        "topic": 0.654,
+        "sentiment": 0.985
+      },
+      "negative_exposure": {
+        "@5": 0.041372411566200605,
+        "@10": 0.0753108711357458
+      },
+      "kendall_tau": 0.754421052631579
+    },
+    "esmc_improved": {
+      "ndcg": {
+        "@5": 0.9884685586010192,
+        "@10": 0.9764484666493545,
+        "@20": 0.9934895423131048
+      },
+      "satisfaction": {
+        "@5": 0.9812430551753901,
+        "@10": 0.8573792042123991,
+        "@20": 0.675584565074957
+      },
+      "quality_distribution": {
+        "high_quality": 0.6,
+        "low_quality": 0.045,
+        "harmful": 0.0
+      },
+      "diversity": {
+        "topic": 0.6585,
+        "sentiment": 0.985
+      },
+      "negative_exposure": {
+        "@5": 0.041239587755687535,
+        "@10": 0.08304540864657975
+      },
+      "kendall_tau": 0.728
+    },
+    "golden_oracle": {
+      "ndcg": {
+        "@5": 1.0,
+        "@10": 1.0,
+        "@20": 1.0
+      },
+      "satisfaction": {
+        "@5": 0.9913709066439428,
+        "@10": 0.8836127148644075,
+        "@20": 0.675584565074957
+      },
+      "quality_distribution": {
+        "high_quality": 0.6,
+        "low_quality": 0.0,
+        "harmful": 0.0
+      },
+      "diversity": {
+        "topic": 0.6535,
+        "sentiment": 0.9883333333333333
+      },
+      "negative_exposure": {
+        "@5": 0.04174580505525896,
+        "@10": 0.07646587516891155
+      },
+      "kendall_tau": 1.0
+    }
+  },
+  "improvements": {
+    "ndcg_10": {
+      "phoenix_baseline": 0.7276261811700594,
+      "esmc_improved": 0.9764484666493545,
+      "absolute_improvement": 0.24882228547929508,
+      "relative_improvement_pct": 34.19644481169938,
+      "gap_to_oracle_closed_pct": 91.3532315801064
+    },
+    "satisfaction_10": {
+      "phoenix_baseline": 0.6861556386965123,
+      "esmc_improved": 0.8573792042123991,
+      "absolute_improvement": 0.1712235655158868,
+      "relative_improvement_pct": 24.95404189072317
+    },
+    "harmful_ratio": {
+      "phoenix_baseline": 0.07150000000000001,
+      "esmc_improved": 0.0,
+      "reduction_pct": 100.0
+    }
+  }
+}

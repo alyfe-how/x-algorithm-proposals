@@ -1,0 +1,5 @@
+ranker,ndcg_5,ndcg_10,ndcg_20,satisfaction_5,satisfaction_10,satisfaction_20,high_quality_ratio,low_quality_ratio,harmful_ratio,topic_diversity,sentiment_diversity,negative_exposure_5,negative_exposure_10,kendall_tau
+phoenix_baseline,0.6526,0.7276,0.8752,0.6657,0.6862,0.6756,0.4005,0.3295,0.0715,0.6585,0.9817,0.2660,0.2467,0.0646
+weighted_scorer,0.9884,0.9828,0.9946,0.9815,0.8661,0.6756,0.6000,0.0145,0.0000,0.6540,0.9850,0.0414,0.0753,0.7544
+esmc_improved,0.9885,0.9764,0.9935,0.9812,0.8574,0.6756,0.6000,0.0450,0.0000,0.6585,0.9850,0.0412,0.0830,0.7280
+golden_oracle,1.0000,1.0000,1.0000,0.9914,0.8836,0.6756,0.6000,0.0000,0.0000,0.6535,0.9883,0.0417,0.0765,1.0000
