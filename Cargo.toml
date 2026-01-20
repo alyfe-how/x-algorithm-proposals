@@ -1,0 +1,26 @@
+[package]
+name = "x-algorithm-proposals"
+version = "0.1.0"
+edition = "2021"
+description = "ESMC Compensatory Engineering proposals for X's For You feed algorithm"
+license = "Apache-2.0"
+repository = "https://github.com/xai-org/x-algorithm"
+
+[dependencies]
+# None required for PoC - pure Rust implementations
+
+[dev-dependencies]
+# For testing
+
+[features]
+default = []
+# Feature flags for gradual rollout
+non_linear_scoring = []
+listwise_reranking = []
+multi_dimensional_diversity = []
+satisfaction_prediction = []
+graduated_visibility = []
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
